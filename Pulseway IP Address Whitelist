@@ -1,0 +1,33 @@
+# Title: Pulseway IP Address Whitelist
+# Description: All the IP Addresses to relay and management servers for cloud-hosted Pulseway RMM deployment.
+# Note: List is updated as needed.
+# Homepage: https://github.com/scalogic/Pulseway
+# Disclaimer: https://github.com/scalogic/Pulseway/main/README.md#disclaimer
+# Last modified: 13 Dec 2026 19:00 UTC
+# Version: 2026.1213.1900.4
+52.144.54.116
+52.144.54.117
+52.144.54.118
+52.144.54.119
+52.144.54.120
+52.144.54.121
+52.144.54.122
+52.144.54.123
+52.144.54.124
+52.144.54.125
+52.144.54.126
+69.65.47.163
+69.65.47.165
+69.65.50.4
+69.65.50.5
+69.65.50.6
+69.65.50.9
+69.65.50.11
+69.65.50.13
+69.65.50.15
+69.65.50.20
+69.65.50.21
+69.65.50.22
+69.65.50.23
+109.233.52.231
+109.233.52.232
