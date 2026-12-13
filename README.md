@@ -4,6 +4,9 @@ Find the Technical details and network addresses listed herein for successful Pu
 These lists are intended for Pulseway MSP Customers. 
 
 ---
+:closed_book: [Pulseway IP List](https://scalogic.ca/lists/Pulseway-IP-Address-Whitelist.txt)
+
+---
 
 > [!NOTE]
 > > Be sure that these addresses are permitted in your Firewall's as well as whitelisted in your EDR / XDR Console, to maintain control of your endpoints and servers even when isolated by your security services during incidents.
